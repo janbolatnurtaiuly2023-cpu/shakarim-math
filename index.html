@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduker - Білім беру платформасы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+    SHAKARIM<span>MATH</span>
+</div>
+            <nav>
+    <ul>
+        <li><a href="index.html">Басты бет</a></li>
+        <li><a href="books.html">Кітаптар</a></li>
+        <li><a href="videos.html">Видеосабақтар</a></li>
+        <li><a href="formulas.html">Формулалар</a></li>
+        <li><a href="tasks.html">Тапсырмалар</a></li>
+    </ul>
+</nav>
+            <div class="auth-buttons">
+    <button class="login-btn" onclick="openModal('loginModal')">Логин</button>
+    <button class="contact-btn" onclick="openModal('registerModal')">Тіркелу</button>
+</div>
+<div class="auth-buttons" id="authSection">
+    </div>
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('loginModal')">&times;</span>
+        <h2>Кіру</h2>
+        <input type="text" id="loginUsername" placeholder="Пайдаланушы аты">
+        <input type="password" id="loginPassword" placeholder="Пароль">
+        <button class="submit-btn" onclick="loginUser()">Кіру</button>
+        <p id="loginMessage"></p>
+    </div>
+</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h4> </h4>
+            <h1> </h1>
+            <p> </p>
+        </div>
+    </section>
+
+    <section class="features">
+    <div class="feature-card">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Кітаптар</h3>
+        <p>Математикалық оқулықтар мен PDF жинақтарды жүктеңіз.</p>
+        <a href="books.html" class="more-btn">Ашу →</a>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-university"></i>
+        <h3>Видео сабақ</h3>
+        <p>Күрделі тақырыптарды видео арқылы оңай меңгеріңіз.</p>
+        <a href="videos.html" class="more-btn">Көру →</a>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-book-open"></i>
+        <h3>Формулалар</h3>
+        <p>Барлық қажетті формулалар мен анықтамалықтар.</p>
+        <a href="formulas.html" class="more-btn">Білу →</a>
+    </div>
+
+    <div class="feature-card">
+        <i class="fas fa-tasks"></i> <h3>Тапсырмалар</h3>
+        <p>Біліміңізді тексеріңіз және тест тапсырыңыз.</p>
+        <a href="tasks.html" class="more-btn">Бастау →</a>
+    </div>
+</section>
+<div id="gradModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <div id="modalBody">
+            </div>
+    </div>
+</div>
+<div id="registerModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('registerModal')">&times;</span>
+        <h2>Тіркелу</h2>
+        <input type="text" id="regUsername" placeholder="Пайдаланушы аты">
+        <input type="password" id="regPassword" placeholder="Пароль">
+        
+        <select id="regRole">
+            <option value="student">Оқушы</option>
+            <option value="teacher">Мұғалім</option>
+        </select>
+        
+        <button class="submit-btn" onclick="registerUser()">Тіркелу</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

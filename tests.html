@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>БЖБ/ТЖБ - SHAKARIMMATH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Басты бетке қайту</a>
+        <h1 class="page-title">БЖБ және ТЖБ тапсырмалары</h1>
+        
+        <div class="class-selection">
+            <button class="grade-btn" onclick="showTests(7)">7-сынып</button>
+            <button class="grade-btn" onclick="showTests(8)">8-сынып</button>
+            </div>
+
+        <div id="test-list" class="test-grid"></div>
+    </div>
+    <script>
+        function showTests(grade) {
+            const list = document.getElementById('test-list');
+            // Мына жерге БЖБ/ТЖБ файлдарына сілтемелер қойылады
+            list.innerHTML = `
+                <div class="test-card">
+                    <h3>${grade}-сынып Алгебра</h3>
+                    <p>БЖБ №1 (1-тоқсан)</p>
+                    <a href="files/bjb7_1.pdf" class="download-btn">Жүктеу</a>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

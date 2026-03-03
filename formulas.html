@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Формулалар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <a href="index.html" class="back-link">← Басты бетке қайту</a>
+    <h1 class="page-title">Формулалар жинағы</h1>
+
+    <div class="subject-selection">
+        <button class="subject-btn" onclick="showFormulas('algebra')">Алгебра</button>
+        <button class="subject-btn" onclick="showFormulas('geometry')">Геометрия</button>
+    </div>
+
+    <div id="formula-list" class="formula-grid">
+        </div>
+</div>
+
+<script src="formulas.js"></script>
+</body>
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Оқулықтар</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+    <a href="index.html" class="back-link">← Басты бетке қайту</a>
+    
+    <h1 class="page-title">Оқулықтар мен анықтамалықтар</h1>
+
+    <div class="subject-selection">
+        <button class="subject-btn" onclick="showClasses('algebra')">
+            <i class="fas fa-calculator"></i> Алгебра
+        </button>
+        <button class="subject-btn" onclick="showClasses('geometry')">
+            <i class="fas fa-draw-polygon"></i> Геометрия
+        </button>
+    </div>
+
+    <div id="class-selection" style="display: none;">
+        <h3>Сыныпты таңдаңыз:</h3>
+        <div class="class-buttons">
+            <button class="grade-btn" onclick="showBooks(7)">7</button>
+            <button class="grade-btn" onclick="showBooks(8)">8</button>
+            <button class="grade-btn" onclick="showBooks(9)">9</button>
+            <button class="grade-btn" onclick="showBooks(10)">10</button>
+            <button class="grade-btn" onclick="showBooks(11)">11</button>
+        </div>
+    </div>
+
+    <div id="book-list" class="book-grid" style="display: none;">
+        </div>
+</div>
+
+<script src="books.js"></script>
+</body>
+</html>

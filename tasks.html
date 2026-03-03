@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тапсырмалар - SHAKARIMMATH</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">SHAKARIM<span>MATH</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="books.html">Кітаптар</a></li>
+                    <li><a href="videos.html">Видеосабақтар</a></li>
+                    <li><a href="formulas.html">Формулалар</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Тапсырмалар мен тесттер</h1>
+
+        <div class="subject-selection">
+            <button class="subject-btn" onclick="showTaskTypes('algebra')">
+                <i class="fas fa-calculator"></i> Алгебра
+            </button>
+            <button class="subject-btn" onclick="showTaskTypes('geometry')">
+                <i class="fas fa-draw-polygon"></i> Геометрия
+            </button>
+        </div>
+
+        <div id="task-types" class="type-selection" style="display: none;">
+            <h3>Тапсырма түрін таңдаңыз:</h3>
+            <div class="type-buttons">
+                <button class="type-btn" onclick="loadTasks('test')">
+                    <i class="fas fa-list-ol"></i> Тест тапсыру
+                </button>
+                <button class="type-btn" onclick="loadTasks('problems')">
+                    <i class="fas fa-pencil-alt"></i> Есеп шығару
+                </button>
+            </div>
+        </div>
+
+        <div id="task-list" class="task-grid" style="display: none;">
+            </div>
+    </div>
+
+    <script src="tasks.js"></script>
+</body>
+</html>

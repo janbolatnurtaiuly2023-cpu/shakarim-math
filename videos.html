@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Видео сабақтар</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="video-page-container">
+    <a href="index.html" class="back-link">← Басты бетке қайту</a>
+    
+    <div id="selection-screen" class="split-container">
+        <div class="split left" onclick="selectSubject('algebra')">
+            <div class="split-content">
+                <i class="fas fa-calculator"></i>
+                <h2>АЛГЕБРА</h2>
+            </div>
+        </div>
+        <div class="split right" onclick="selectSubject('geometry')">
+            <div class="split-content">
+                <i class="fas fa-draw-polygon"></i>
+                <h2>ГЕОМЕТРИЯ</h2>
+            </div>
+        </div>
+    </div>
+
+    <div id="class-screen" class="class-selection" style="display: none; text-align: center; padding: 50px;">
+        <button onclick="backToSubjects()" class="back-btn">← Пәндерге қайту</button>
+        <h2 id="selected-subject-name" style="margin: 20px 0; color: #002147;"></h2>
+        <div class="class-buttons">
+            <button class="grade-btn" onclick="showVideos(7)">7-сынып</button>
+            <button class="grade-btn" onclick="showVideos(8)">8-сынып</button>
+            <button class="grade-btn" onclick="showVideos(9)">9-сынып</button>
+            <button class="grade-btn" onclick="showVideos(10)">10-сынып</button>
+            <button class="grade-btn" onclick="showVideos(11)">11-сынып</button>
+        </div>
+    </div>
+
+    <div id="video-content" class="video-content-area" style="display: none;">
+        <button onclick="backToClasses()" class="back-btn">← Сыныптарға қайту</button>
+        <h1 id="final-title"></h1>
+        <div id="video-list" class="video-grid"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
